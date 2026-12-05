@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/me/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#050607" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#eef0f2" media="(prefers-color-scheme: light)" />
+    <title>Reggie Sinyage — full-stack software engineer</title>
+    <meta
+      name="description"
+      content="Full-stack software engineer in Johannesburg, open to roles. Built Upskale Labs end to end: per-business infrastructure, a 239-route Go API, an offline-first point of sale, and Upskale Studio, a language with two compilers."
+    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Reggie Sinyage — full-stack software engineer" />
+    <meta
+      property="og:description"
+      content="Case studies: a multi-tenant commerce platform, and a storefront studio with its own language and two compilers held identical by golden tests."
+    />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Reggie Sinyage",
+        "jobTitle": "Full-stack software engineer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Johannesburg", "addressCountry": "ZA" },
+        "sameAs": ["https://github.com/iamsinyagepr", "https://www.linkedin.com/in/reggie-phathutshedzo-sinyage-0003b01bb/"]
+      }
+    </script>
+    <!-- The theme before the first paint: the same key as the site (src/lib/theme.ts). -->
+    <script>
+      try {
+        var choice = localStorage.getItem('upskale.theme');
+        document.documentElement.dataset.theme =
+          choice === 'light' || choice === 'dark'
+            ? choice
+            : matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+      } catch (e) {}
+    </script>
+    <style>
+      html { background: #fbfcfd; color-scheme: light; }
+      html[data-theme='dark'] { background: #050607; color-scheme: dark; }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/me/assets/portfolio-BGngeYiL.js"></script>
+    <link rel="stylesheet" crossorigin href="/me/assets/portfolio-BiAbTmrM.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Reggie Sinyage, full-stack software engineer. Resume: /reggie-sinyage-resume.pdf</noscript>
+  </body>
+</html>
